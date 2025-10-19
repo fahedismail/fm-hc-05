@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+
+:root{
+    --color-white:#ffffff;
+    --color-black:#000000;
+    --color-gray100:#f2f2f2;
+    --color-green950:#004140;
+    --color-green500:#19b89d;
+    --color-cyan800:#006971;
+    --color-cyan500:#26b5c0;
+    --color-gold500:#e28625;
+    --color-gold200:#ffd473;
+    --fontfamily-bigShoulders: 'Big Shoulders Display', sans-serif;
+    --fontfamily-lexed: 'Lexend Deca', sans-serif;
+    --preset1-size:40px;
+    --preset1-line:120%;
+    --preset1-weight:700;
+    --preset1-space:0;
+    --preset2-size:15px;
+    --preset2-line:165%;
+    --preset2-weight:400;
+    --preset2-space:0;
+}
+
+html, body{
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+*,
+*:before,
+*:after{
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    padding: 50px 0;
+    width: 327px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 327px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 48px;
+}
+
+.container-card{
+    width: 231px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 32px;
+}
+
+.container-icon{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 0;
+}
+
+.container-text{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+}
+
+.sedan{background-color:
+    var(--color-gold500); 
+    border-radius: 8px 8px 0 0;
+}
+
+.suv{background-color: var(--color-cyan800);}
+
+.luxury{
+    background-color: var(--color-green950); 
+    border-radius: 0 0 8px 8px;
+}
+
+.sedan-c{background-color: #B56B1E;}
+
+.suv-c{background-color: #00545A;}
+
+.luxury-c{background-color: #003433;}
+
+button{
+    background-color: var(--color-gray100);
+    padding: 8px 32px;
+    border-radius: 25px;
+    border: none;
+    width: 147px;
+    height: 48px;
+    margin-top: auto;
+}
+
+
+.sedan-f{color: #B56B1E;}
+.suv-f{color: #00545A;}
+.luxury-f{color: #003433;}
+
+h1{
+    font-size: var(--preset1-size);
+    font-family: var(--fontfamily-bigShoulders);
+    font-weight: var(--preset1-weight);
+    line-height: var(--preset1-line);
+    margin: 0;
+    color: var(--color-white);
+}
+
+p{
+    font-size: var(--preset2-size);
+    font-family: var(--fontfamily-lexed);
+    font-weight: var(--preset2-weight);
+    line-height: var(--preset2-line);
+    margin: 0;
+    color: var(--color-white);
+}
+
+button:hover{
+    border: 2px solid white;
+    background-color: transparent;
+    color: white;
+}
+
+@media (min-width:768px) {
+
+main{
+    padding: 50px 0;
+    width: 608px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 608px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 48px;
+}
+
+.container-card{
+    width: 448px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 32px;
+}
+
+
+}
+
+
+@media (min-width:1440px) {
+
+main{
+    padding: 50px 0;
+    width: 921px;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.container{
+    width: 921px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px;
+}
+
+.container-card{
+    width: 212px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 40px;
+}
+
+
+.container-text{
+    height: 325px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card{
+    flex-grow: 1;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sedan{border-radius: 8px 0 0 8px ;}
+.luxury{border-radius: 0 8px 8px 0;}
+
+}
